@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <report-views version="2.0" >
  <header>
-  <DateModified>2021-11-27T17:46:29</DateModified>
+  <DateModified>2022-04-15T15:24:26</DateModified>
   <ModuleName>signed_adder</ModuleName>
   <SummaryTimeStamp>Unknown</SummaryTimeStamp>
-  <SavedFilePath>G:/VHDL_CODE/example_session_1/signed_adder/iseconfig/signed_adder.xreport</SavedFilePath>
-  <ImplementationReportsDirectory>G:/VHDL_CODE/example_session_1/signed_adder</ImplementationReportsDirectory>
+  <SavedFilePath>E:/VHDL_Code_github/001_signed_adder/iseconfig/signed_adder.xreport</SavedFilePath>
+  <ImplementationReportsDirectory>E:/VHDL_Code_github/001_signed_adder\</ImplementationReportsDirectory>
   <DateInitialized>2021-11-27T17:31:21</DateInitialized>
   <EnableMessageFiltering>false</EnableMessageFiltering>
  </header>

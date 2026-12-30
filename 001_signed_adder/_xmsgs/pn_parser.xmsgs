@@ -8,7 +8,7 @@
 <!-- Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.    -->
 
 <messages>
-<msg type="info" file="ProjectMgmt" num="1061" ><arg fmt="%s" index="1">Parsing VHDL file &quot;G:/VHDL_CODE/example_session_1/signed_adder/sigend_adder_TestBench.vhd&quot; into library work</arg>
+<msg type="info" file="ProjectMgmt" num="1061" ><arg fmt="%s" index="1">Parsing VHDL file &quot;E:/VHDL_Code_github/001_signed_adder/signed_adder.vhd&quot; into library work</arg>
 </msg>
 
 </messages>
