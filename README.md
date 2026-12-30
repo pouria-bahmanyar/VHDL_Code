@@ -1,18 +1,17 @@
 # VHDL designs for digital logic and signal processing
 
-Course exercises in VHDL, from basic combinational logic to fixed-point filters, FFT-based correlation and pulse frequency estimation. The projects were made with Xilinx ISE 14.7. Most target a Spartan-6 (XC6SLX9); folder 018 targets a Virtex-6.
+VHDL exercises and course examples, from basic combinational logic to fixed-point filters, FFT-based correlation and pulse frequency estimation. The projects were made with Xilinx ISE 14.7. Most target a Spartan-6 (XC6SLX9); folder 018 targets a Virtex-6.
 
 ## Authorship
 
-All designs in this repository are exercises from a VHDL course.
+This repository comes from the Farad Andish VHDL course.
 
-- **Written by me while following the course:** 000, 001, 003 to 006, 019 to 021 and `SPI_Protocol`.
-- **TO CONFIRM BEFORE MERGING:** whether 002, 007 to 018, `Simple_Algorithm` and `SysGen_Example` are my own code or project files supplied with the course.
-- **TO CONFIRM BEFORE MERGING:** course name and teacher to credit.
+- **Written by me during the course:** 000, 001, 003 to 006, 019 to 021 and `SPI_Protocol`. The code in 019 matches the course example in 013.
+- **Course material from the instructor:** 002, 007 to 018, `Simple_Algorithm` and `SysGen_Example`.
 
 Files in the `ipcore_dir` folders and the generated files in `SysGen_Example` come from Xilinx tools and remain under Xilinx's terms.
 
-## Selected designs
+## Selected designs I wrote
 
 ### [4-point FFT](006_FFT_4_Point)
 
